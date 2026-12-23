@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line: string =
-  "Bitcoin wins: every AI moat gets cloned within a quarter, but nobody can clone a hard cap of 21 million coins.";
+  "Bitcoin wins the next 12 months: AI breakthroughs become features, features kill margins, but nobody can print the 21,000,001st coin.";
 
 if (line.includes("\n") || line.includes("\r")) {
   throw new Error("Entry must be a single line.");
